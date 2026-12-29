@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 动画总导演 V1.4"
+  short_description: "编排日系原画、攻防、极端透视、特效作画和环境破坏，核对多图与预算"
+  default_prompt: "用 $ai-animation-director 创作一段日系战斗动画，先输出关键交锋、镜头、参考图分工与预算预览。"

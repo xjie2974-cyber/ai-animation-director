@@ -1,0 +1,144 @@
+{
+  "mode": "original",
+  "seconds": 12,
+  "fps": 25,
+  "ratio": "21:9",
+  "art": {
+    "palette": "赭金石殿、褪色靛蓝布料，朱红仅留给围巾",
+    "light": "从右上方破窗斜射，浅水映亮下颌"
+  },
+  "shots": [
+    {
+      "id": "counter",
+      "seconds": 8,
+      "prompt": "金色水殿，短黑发的成年击钟师左手持一把铜槌，红围巾。青铜巨像挡住胸前金锣。两个对手一直留在同一条动作轴上。",
+      "beats": [
+        {
+          "end": 3,
+          "action": "击钟师冲向锣心，巨像主动横扫截击，拳头砸在水里",
+          "camera": "从水面看清拳头和脸之间的距离",
+          "sound": "脚步由左至右，呼啸擦过后水声炸开"
+        },
+        {
+          "end": 6,
+          "action": "击钟师踩住腕甲，趁巨像回收手臂时借力跃起",
+          "camera": "由脚下的铆钉带到肩后，转向锣心",
+          "sound": "两声急促金属踏响，随后抽去配乐"
+        },
+        {
+          "end": 8,
+          "action": "她用短槌敲中胸锣。巨像扭身失衡，左肩护板脱开",
+          "camera": "从锤头附近退开，露出整条传力路径",
+          "sound": "一记闷响后钟声铺开"
+        }
+      ],
+      "combat": [
+        {
+          "start": 0,
+          "contact": 42,
+          "end": 75,
+          "attacker": "巨像",
+          "defender": "击钟师",
+          "windup": "髋部右旋、右肘后拉",
+          "attack": "右拳从右向左封住通道",
+          "response": "折髋后仰，拳沿差一指掠过鼻尖，围巾尾端晚两帧卷起",
+          "result": "巨像打空，右拳沉入水下，腕甲成了踏板",
+          "camera": {
+            "move": "dodge",
+            "near": "铜拳下缘",
+            "land": "她的眼睛与水下拳背同框"
+          },
+          "sound": "贴耳短风声",
+          "fx": "evade",
+          "damage": [
+            {
+              "target": "拳下浅水",
+              "material": "water",
+              "delay": 5,
+              "direction": "画面左侧",
+              "remains": "逐渐衰减的横向回波"
+            }
+          ]
+        },
+        {
+          "start": 75,
+          "contact": 101,
+          "end": 150,
+          "attacker": "击钟师",
+          "defender": "巨像",
+          "windup": "低蹲、右脚蹬水",
+          "attack": "踩住拳背，左足落到抬起的腕甲",
+          "response": "试图反拧腕甲甩人，她顺着扭力跃过封挡",
+          "result": "她离开肩线，左手铜槌举过耳侧",
+          "camera": {
+            "move": "orbit",
+            "near": "湿围巾尾",
+            "land": "胸锣与人物同侧的斜俯角"
+          },
+          "sound": "鞋底蹬响铆钉",
+          "fx": "water",
+          "peak": 3
+        },
+        {
+          "start": 150,
+          "contact": 164,
+          "end": 200,
+          "attacker": "击钟师",
+          "defender": "巨像",
+          "windup": "屈肘蓄力、腰胯转正",
+          "attack": "铜槌斜向下敲中锣心",
+          "response": "上身向后折，左膝先失稳",
+          "result": "左肩甲沿接缝松脱，落进浅水",
+          "camera": {
+            "move": "recoil",
+            "near": "槌头下缘",
+            "land": "倾斜的巨像与右侧石柱"
+          },
+          "sound": "钟声贴着槌头起音",
+          "fx": "impact",
+          "peak": 2,
+          "damage": [
+            {
+              "target": "左肩甲",
+              "material": "metal",
+              "delay": 3,
+              "direction": "后上方",
+              "remains": "缺失的外板和歪斜铆钉",
+              "flight": {
+                "up": 0.95,
+                "height": 1.85,
+                "horizontal": 2.3
+              }
+            },
+            {
+              "target": "肩甲落点",
+              "material": "water",
+              "delay": 21,
+              "direction": "左前方",
+              "remains": "环绕沉甲的泡沫"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "seconds": 4,
+      "prompt": "承接铜槌敲击后的静场，击钟师左手持槌，始终在巨像左侧。",
+      "beats": [
+        {
+          "end": 2,
+          "action": "她落地卸力，巨像身后的吊钟还在摆动",
+          "camera": "低角度后退，近处甲片掠过画沿",
+          "sound": "两次间隔渐长的铜环碰撞"
+        },
+        {
+          "end": 4,
+          "action": "水中倒影被一滴水打碎，击钟师放松握柄",
+          "camera": "焦点由裂缝移到水面",
+          "sound": "余音渐弱，只留水滴"
+        }
+      ]
+    }
+  ]
+}

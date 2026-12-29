@@ -1,0 +1,111 @@
+{
+  "mode": "original",
+  "fps": 25,
+  "seconds": 5,
+  "ratio": "16:9",
+  "single_take": true,
+  "shots": [
+    {
+      "id": "pulse01",
+      "seconds": 5,
+      "prompt": "无对白。夜色中，悬空的铜质音叉与发光的蓝色玻璃珠。日系手绘特效叠合细腻三维材质。一镜到底。所有能量都从球与音叉的接触点释放。",
+      "beats": [
+        {
+          "end": 2,
+          "action": "玻璃珠从左向右急坠，恰好在第2秒击中音叉",
+          "camera": "镜头贴着玻璃珠尾迹俯冲，接触点居中",
+          "sound": "风声上扬"
+        },
+        {
+          "end": 2.4,
+          "action": "接触瞬间音叉弯曲回弹，电弧点亮刻纹",
+          "camera": "借反作用力骤退",
+          "sound": "金属共振"
+        },
+        {
+          "end": 5,
+          "action": "水面涟漪映出逐渐熄灭的刻纹",
+          "camera": "镜头减速抬升",
+          "sound": "清亮尾音淡去"
+        }
+      ],
+      "events": [
+        {
+          "type": "ramp",
+          "at": 10,
+          "frames": 28
+        },
+        {
+          "type": "echo",
+          "at": 33,
+          "frames": 15
+        },
+        {
+          "type": "lines",
+          "at": 39,
+          "frames": 11,
+          "center": [
+            0.5,
+            0.5
+          ],
+          "strength": 0.56
+        },
+        {
+          "type": "smear",
+          "at": 47,
+          "frames": 3
+        },
+        {
+          "type": "impact",
+          "at": 50,
+          "frames": 2
+        },
+        {
+          "type": "hit",
+          "at": 50
+        },
+        {
+          "type": "hold",
+          "at": 50,
+          "frames": 3
+        },
+        {
+          "type": "flash",
+          "at": 52,
+          "frames": 3,
+          "strength": 0.28
+        },
+        {
+          "type": "shake",
+          "at": 53,
+          "frames": 7,
+          "strength": 0.7
+        },
+        {
+          "type": "lightning",
+          "at": 53,
+          "frames": 7,
+          "center": [
+            0.5,
+            0.5
+          ],
+          "target": [
+            0.82,
+            0.14
+          ],
+          "color": "#69D9FF"
+        },
+        {
+          "type": "wave",
+          "at": 54,
+          "frames": 14
+        },
+        {
+          "type": "spark",
+          "at": 54,
+          "frames": 21
+        }
+      ]
+    }
+  ]
+}

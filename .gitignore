@@ -1,0 +1,12 @@
+.env*
+*.key
+*.pem
+*.db*
+*.sqlite*
+*.mp4
+*.png
+*.jpg
+*.zip
+__pycache__/
+.venv/
+bell-preview/
